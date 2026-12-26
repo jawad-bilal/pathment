@@ -2,51 +2,43 @@
 node_modules/
 .pnp
 .pnp.js
-
 # Environment / secrets
+.env
+.env.local
 .env.*.local
 *.pem
-
 # Build output
 .next/
 out/
 dist/
 build/
 *.tsbuildinfo
-
 # Logs
 logs/
 *.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-
 # Caches
 .cache/
 .turbo/
 .eslintcache
-
 # Coverage / tests
 coverage/
-
 # Editor / OS
+.vscode/
 .idea/
 .DS_Store
 Thumbs.db
-
 # Uploads (local dev)
 uploads/
-
 articles
 # Local ops runbook — infra details, never commit
 OPS-RUNBOOK.local.md
 *.local.md
-
 # local promote-to-main helper
 promote.sh
-
 # Local-only helpers, committed by accident once — keep them off the repo.
 # changelog.json is the paste buffer for the admin "What's New" JSON import.
 changelog.json
 create-github-issues-*.sh
-config.bat
